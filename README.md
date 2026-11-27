@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/sriram-2601/Leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0448-find-all-numbers-disappeared-in-an-array](https://github.com/sriram-2601/Leetcode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/sriram-2601/Leetcode/tree/master/1346-check-if-n-and-its-double-exist) |
 ## Two Pointers
 |  |
@@ -14,6 +15,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [0448-find-all-numbers-disappeared-in-an-array](https://github.com/sriram-2601/Leetcode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/sriram-2601/Leetcode/tree/master/1346-check-if-n-and-its-double-exist) |
 ## Binary Search
 |  |
